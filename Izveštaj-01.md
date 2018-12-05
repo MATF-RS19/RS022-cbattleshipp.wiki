@@ -7,3 +7,4 @@
 * Mogućnost unosa imena igrača
 * Sinhronizacija korisničkih niti
 * Pokretanje igre za dva povezana igrača
+* Bolja obrada grešaka
