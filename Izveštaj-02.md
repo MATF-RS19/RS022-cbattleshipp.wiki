@@ -10,5 +10,6 @@ Promenjen korisnički interfejs:
 
 ## Naredni ciljevi
 * Omogućiti pokretanje igre za više igrača
+* Bolja obrada poruka izmedju igrača i servera
 * Bolja obrada grešaka
 * Implementacija igre
