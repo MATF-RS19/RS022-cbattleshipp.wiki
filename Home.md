@@ -10,8 +10,8 @@ Reports only in Serbian
 ## Current game screenshots
 ### Client side
 ![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/start01.png)
-![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game11.png)
-![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game12.png)
+![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game21.png)
+
 
 ### Server side
 ![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/server11.png)
