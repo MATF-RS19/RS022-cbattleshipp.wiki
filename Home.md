@@ -6,6 +6,7 @@ Reports only in Serbian
 * [Report 01](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-01)
 * [Report 02](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-02)
 * [Report 03](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-03)
+* [Report 04](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-04)
 
 ## Current game screenshots
 ### Client side
