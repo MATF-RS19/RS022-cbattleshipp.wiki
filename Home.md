@@ -2,7 +2,7 @@
 
 Simple online worldwide known pencil and paper game built with Qt.
 
-Reports only in Serbian
+## Development reports (Serbian only)
 * [Report 01](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-01)
 * [Report 02](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-02)
 * [Report 03](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-03)
