@@ -8,7 +8,7 @@ Simple online worldwide known pencil and paper game built with Qt.
 * [Report 03](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-03)
 * [Report 04](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-04)
 * [Report 05](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-05)
-* [Report 06](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-05)
+* [Report 06](https://github.com/MATF-RS19/RS022-cbattleshipp/wiki/Izve%C5%A1taj-06)
 
 ## Current game screenshots
 ### Client side
