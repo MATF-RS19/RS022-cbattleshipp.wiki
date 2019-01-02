@@ -10,4 +10,4 @@
 * Refaktorisanje koda
 
 ## Izgled igre
-![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game62.png)
+![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game52.png)
