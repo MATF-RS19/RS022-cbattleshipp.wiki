@@ -8,3 +8,6 @@ Izmenjen korisnički interfejs
  
 ## Naredni ciljevi
 * Implementacija i iscrtavanje igre
+
+## Izgled igre
+![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game12.png)
