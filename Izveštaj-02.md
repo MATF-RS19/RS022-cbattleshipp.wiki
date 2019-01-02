@@ -13,3 +13,6 @@ Promenjen korisnički interfejs:
 * Bolja obrada poruka izmedju igrača i servera
 * Bolja obrada grešaka
 * Implementacija igre
+
+## Izgled igre
+![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game02.png)
