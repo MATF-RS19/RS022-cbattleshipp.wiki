@@ -18,4 +18,4 @@ Simple online worldwide known pencil and paper game built with Qt.
 ![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/game72.png)
 
 ### Server side
-![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/server11.png)
+![](https://github.com/MATF-RS19/RS022-cbattleshipp/blob/master/screenshots/server21.png)
